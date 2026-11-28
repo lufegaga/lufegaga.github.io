@@ -1,28 +1,23 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8">
-    <title>Fórmula matemática en línea</title>
-  </head>
-  
-  <body>
-    
-        <nav>
-          <button class="boton">HAGA CLIC AQUÍ</button>
-          
-      </nav>
-  
-    <div class="caja">
-      <form onsubmit="event.preventDefault(); calcular();">
-      <h1>Calcular la formula y=100e<sup>-0.0572(t)</sup>+35</h1><br>
-      <h2><b>Ingresa el valor de "t" rey:<br></b></h2>
-      <input type="number" id="t" name="t">
-      <button type="submit">Calcular</button>
-      <p id="resultado"></p>
-    </form>
-    </div>
-    
-    <script>
+<head>
+<meta charset="utf-8"/>
+<title>Fórmula matemática en línea</title>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
+<body>
+<nav>
+<button class="boton">HAGA CLIC AQUÍ</button>
+</nav>
+<div class="caja">
+<form onsubmit="event.preventDefault(); calcular();">
+<h1>Calcular la formula y=100e<sup>-0.0572(t)</sup>+35</h1><br/>
+<h2><b>Ingresa el valor de "t" rey:<br/></b></h2>
+<input id="t" name="t" type="number"/>
+<button type="submit">Calcular</button>
+<p id="resultado"></p>
+</form>
+</div>
+<script>
       function calcular() {
         var t = document.getElementById("t").value;
         var y = 100 * Math.exp(-0.0572 * t) + 35;
@@ -36,8 +31,8 @@
         caja.classList.add('activo');
       });
     </script>
-  </body>
-  <style>
+</body>
+<style>
     
 
     
